@@ -1,0 +1,38 @@
+@use '../variables' as *;
+
+@mixin header{
+    display: flex;
+    justify-content: space-around ;
+    gap: 1rem;
+    font-weight: bold;
+    align-items: center;
+}
+
+@mixin headerBox{
+    position: sticky;
+    top:0;
+    background-color: #FFF7E6;
+    margin-top: 3px;
+    border-bottom: 1px solid #3E2500;
+    z-index: 10;
+}
+
+@mixin navList{
+    list-style: none;              
+    display: flex;        
+    gap: 1.5rem;          
+    align-items: center;
+    text-decoration: none;
+    margin: 20px;
+}
+
+@mixin navButton{
+    text-decoration: none;  
+    color: $color-text;     
+    font-weight: 500;
+    transition: color 0.3s;
+
+        &:hover {
+          color: #BA6F00;
+        }
+}

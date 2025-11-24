@@ -1,0 +1,15 @@
+@use '../variables' as *;
+
+
+@mixin footer{
+   background-color: #daa459; // couleur miel, similaire à ta capture
+  color: #000;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  padding: 40px 60px;
+  flex-wrap: wrap;
+  border-top-left-radius: 60px;
+  position: relative;
+
+}
